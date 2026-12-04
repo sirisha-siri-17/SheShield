@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Logging Out - Women's Health Platform</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f8f9fa;
+      font-family: Arial, sans-serif;
+    }
+    .logout-message {
+      text-align: center;
+      padding: 30px;
+      border-radius: 10px;
+      background-color: #fff;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+  </style>
+</head>
+<body>
+  <div class="logout-message">
+    <h2>Logging you out...</h2>
+    <p>Please wait a moment.</p>
+  </div>
+
+  <script>
+    // Clear session/local storage or cookies here
+    // Example: clear localStorage item 'userToken' or 'loggedIn'
+    localStorage.removeItem('userToken');
+    localStorage.removeItem('loggedIn');
+
+    // Add other session clearing logic if needed, like cookies
+
+    // Redirect to login page after short delay
+    setTimeout(() => {
+      window.location.href = 'frontpage.html';
+    }, 1500);
+  </script>
+</body>
+</html>
+

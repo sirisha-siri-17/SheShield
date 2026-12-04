@@ -1,0 +1,843 @@
+	<!DOCTYPE html>
+	<html lang="en">
+	<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1" />
+	<title>Pregnancy Care - Women's Health Platform</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+	<link href="css/style.css" rel="stylesheet" />
+	<style>
+	body {
+	background: #f8f9fa;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	}
+	.module-content {
+	padding: 40px 0;
+	}
+	h1 {
+	color: #e83e8c;
+	font-weight: 700;
+	margin-bottom: 30px;
+	}
+	h2 {
+	color: #d63384;
+	margin-top: 50px;
+	margin-bottom: 30px;
+	text-align: center;
+	border-bottom: 2px solid #f8d7e8;
+	padding-bottom: 10px;
+	}
+	h3 {
+	color: #c72e7e;
+	margin-top: 20px;
+	}
+	.video-container iframe {
+	width: 100%;
+	height: 300px;
+	border-radius: 10px;
+	box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+	}
+	img {
+	border-radius: 10px;
+	box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+	margin-bottom: 15px;
+	}
+	footer {
+	background-color: #343a40;
+	color: white;
+	padding: 30px 0;
+	}
+	.card {
+	border-radius: 10px;
+	box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+	margin-bottom: 30px;
+	border: none;
+	overflow: hidden;
+	}
+	.card-header {
+	background-color: #f8d7e8;
+	font-weight: 600;
+	font-size: 1.1rem;
+	padding: 15px 20px;
+	}
+	.pregnancy-icon {
+	font-size: 24px;
+	margin-right: 10px;
+	color: #e83e8c;
+	}
+	.trimester-card {
+	transition: transform 0.3s;
+	}
+	.trimester-card:hover {
+	transform: translateY(-5px);
+	}
+	.nav-pills .nav-link.active {
+	background-color: #e83e8c;
+	}
+	.nav-pills .nav-link {
+	color: #d63384;
+	}
+	.tips-list li {
+	margin-bottom: 12px;
+	position: relative;
+	padding-left: 25px;
+	}
+	.tips-list li:before {
+	content: "•";
+	color: #e83e8c;
+	font-size: 20px;
+	position: absolute;
+	left: 0;
+	top: -2px;
+	}
+	.exercise-card {
+	height: 100%;
+	}
+	.tab-content {
+	padding: 20px;
+	background-color: white;
+	border-radius: 0 0 10px 10px;
+	}
+	.food-table {
+	width: 100%;
+	margin-bottom: 20px;
+	}
+	.food-table th {
+	background-color: #f8d7e8;
+	padding: 10px;
+	}
+	.food-table td {
+	padding: 10px;
+	border-bottom: 1px solid #eee;
+	}
+	.warning {
+	background-color: #fff3f3;
+	border-left: 4px solid #ff6b6b;
+	padding: 15px;
+	margin: 15px 0;
+	}
+	.recommended {
+	background-color: #f0fff4;
+	border-left: 4px solid #48bb78;
+	padding: 15px;
+	margin: 15px 0;
+	}
+	.trimester-banner {
+	background-color: #f8d7e8;
+	padding: 15px;
+	border-radius: 10px;
+	margin-bottom: 20px;
+	text-align: center;
+	font-weight: bold;
+	font-size: 1.2rem;
+	}
+	.media-gallery {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 15px;
+	margin: 20px 0;
+	}
+	.media-gallery img {
+	width: calc(33.333% - 10px);
+	height: 120px;
+	object-fit: cover;
+	}
+	.week-by-week {
+	background-color: #f0f8ff;
+	padding: 20px;
+	border-radius: 10px;
+	margin: 20px 0;
+	}
+	.week-progress {
+	margin-bottom: 15px;
+	}
+	.progress {
+	height: 10px;
+	margin-bottom: 5px;
+	}
+	</style>
+	</head>
+	<body>
+	<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm">
+	<div class="container">
+	<a class="navbar-brand fw-bold text-danger" href="index4.html">SHE SHEILD</a>
+	<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+	<span class="navbar-toggler-icon"></span>
+	</button>
+	<div class="collapse navbar-collapse" id="navbarNav">
+	<ul class="navbar-nav me-auto">
+	<li class="nav-item">
+	<a class="nav-link" href="period3.html"><i class="fas fa-calendar-alt me-1"></i>Period Care</a>
+	</li>
+	<li class="nav-item">
+	<a class="nav-link" href="pcod4.html"><i class="fas fa-venus me-1"></i> PCOD</a>
+	</li>
+	<li class="nav-item">
+	<a class="nav-link active" href="pregnancy3.html"><i class="fas fa-baby me-1"></i> Pregnancy Care</a>
+	</li>
+	</ul>
+	<ul class="navbar-nav">
+	<li class="nav-item">
+	<a class="btn btn-outline-danger" href="logout.html">Logout</a>
+	</li>
+	</ul>
+	</div>
+	</div>
+	</nav>
+	
+	<div class="container module-content">
+	<h1 class="text-center">🤰 Comprehensive Pregnancy Care Guide</h1>
+	
+	
+	
+	<div class="week-by-week">
+	<h3 class="text-center">Your Pregnancy Progress</h3>
+	<div class="row">
+	<div class="col-md-4 week-progress">
+	<h5>First Trimester (Weeks 1-12)</h5>
+	<div class="progress">
+	<div class="progress-bar bg-danger" role="progressbar" style="width: 25%" aria-valuenow="25" aria-valuemin="0" aria-valuemax="100"></div>
+	</div>
+	<p>Baby's size: Poppy seed to Lime</p>
+	</div>
+	<div class="col-md-4 week-progress">
+	<h5>Second Trimester (Weeks 13-27)</h5>
+	<div class="progress">
+	<div class="progress-bar bg-warning" role="progressbar" style="width: 50%" aria-valuenow="50" aria-valuemin="0" aria-valuemax="100"></div>
+	</div>
+	<p>Baby's size: Lemon to Eggplant</p>
+	</div>
+	<div class="col-md-4 week-progress">
+	<h5>Third Trimester (Weeks 28-40+)</h5>
+	<div class="progress">
+	<div class="progress-bar bg-success" role="progressbar" style="width: 75%" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
+	</div>
+	<p>Baby's size: Butternut squash to Watermelon</p>
+	</div>
+	</div>
+	</div>
+	
+	<ul class="nav nav-pills mb-4 justify-content-center" id="pills-tab" role="tablist">
+	<li class="nav-item" role="presentation">
+	<button class="nav-link active" id="pills-first-tab" data-bs-toggle="pill" data-bs-target="#pills-first" type="button" role="tab">First Trimester</button>
+	</li>
+	<li class="nav-item" role="presentation">
+	<button class="nav-link" id="pills-second-tab" data-bs-toggle="pill" data-bs-target="#pills-second" type="button" role="tab">Second Trimester</button>
+	</li>
+	<li class="nav-item" role="presentation">
+	<button class="nav-link" id="pills-third-tab" data-bs-toggle="pill" data-bs-target="#pills-third" type="button" role="tab">Third Trimester</button>
+	</li>
+	</ul>
+	
+	<div class="tab-content" id="pills-tabContent">
+	<!-- First Trimester -->
+	<div class="tab-pane fade show active" id="pills-first" role="tabpanel">
+	<div class="trimester-banner">First Trimester (Weeks 1-12)</div>
+	
+	<div class="row">
+	<div class="col-md-6">
+	<h3>Nutrition</h3>
+	<img src="https://th.bing.com/th/id/OIP.INnjvSXTwEQ-CTA-wKY-sQHaJ4?cb=iwc2&rs=1&pid=ImgDetMain" alt="Healthy pregnancy foods" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://healthwire.pk/wp-content/uploads/2022/08/green-leafy-vegetables.jpg" alt="Leafy greens">
+	<img src="https://c8.alamy.com/comp/DKNTEG/different-types-of-citrus-fruits-orange-lime-lemon-tangerine-DKNTEG.jpg" alt="Citrus fruits">
+	<img src="https://th.bing.com/th/id/OIP.DxZkq3hp1NJSP6uhwjU05gHaHa?cb=iwc2&rs=1&pid=ImgDetMain" alt="Whole grains">
+	</div>
+	
+	<div class="recommended">
+	<h5>Recommended Foods:</h5>
+	<ul>
+	<li>Leafy greens (spinach, kale) for folic acid - essential for preventing neural tube defects</li>
+	<li>Citrus fruits for vitamin C - helps with iron absorption and immunity</li>
+	<li>Whole grains for B vitamins - provides sustained energy</li>
+	<li>Lean proteins (chicken, fish, beans) - supports tissue growth</li>
+	<li>Ginger tea or candies for nausea - natural remedy for morning sickness</li>
+	</ul>
+	</div>
+	
+	<div class="warning">
+	<h5>Foods to Avoid:</h5>
+	<ul>
+	<li>Raw or undercooked meats and eggs - risk of salmonella and listeria</li>
+	<li>Unpasteurized dairy products - may contain harmful bacteria</li>
+	<li>High-mercury fish (swordfish, king mackerel) - can affect fetal brain development</li>
+	<li>Excessive caffeine (>200mg/day) - linked to miscarriage risk</li>
+	<li>Alcohol and tobacco - can cause fetal alcohol syndrome and complications</li>
+	</ul>
+	</div>
+	
+	<div class="video-container mt-4">
+	<iframe width="320" height="560"
+	src="https://www.youtube.com/embed/J31V8uMwJrY"
+	title="YouTube video player" frameborder="0"
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+	allowfullscreen>
+	</iframe>
+	</div>
+	</div>
+	
+	<div class="col-md-6">
+	<h3>Exercise & Yoga</h3>
+	<img src="https://th.bing.com/th/id/OIP.2rqA5JCeeDm5cEt0CL4FAAHaE8?w=255&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Prenatal yoga" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://th.bing.com/th/id/OIP.K5p_AfnptOPgKX3v8PfuRQHaEK?w=321&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Prenatal yoga">
+	<img src="https://th.bing.com/th/id/OIP.pannTDPnsoDrM5hafaosqgHaDz?w=267&h=179&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Walking">
+	<img src="https://th.bing.com/th/id/OIP.HECGmtq9J7Zku_Emnbn6rgHaE8?cb=iwc2&rs=1&pid=ImgDetMain" alt="Swimming">
+	</div>
+	
+	<div class="recommended">
+	<h5>Recommended Exercises:</h5>
+	<ul>
+	<li>Walking (20-30 minutes daily) - gentle cardiovascular exercise</li>
+	<li>Prenatal yoga (avoid hot yoga) - improves flexibility and reduces stress</li>
+	<li>Swimming or water aerobics - low-impact full-body workout</li>
+	<li>Pelvic floor exercises (Kegels) - strengthens muscles for labor</li>
+	<li>Low-impact aerobics - maintains fitness without joint strain</li>
+	</ul>
+	</div>
+	
+	<div class="warning">
+	<h5>Exercises to Avoid:</h5>
+	<ul>
+	<li>High-impact activities (running, jumping) - can cause discomfort</li>
+	<li>Contact sports - risk of abdominal trauma</li>
+	<li>Exercises with risk of falling - balance changes during pregnancy</li>
+	<li>Heavy weight lifting - can strain joints and core</li>
+	<li>Exercises lying flat on back after 16 weeks - can restrict blood flow</li>
+	</ul>
+	</div>
+	
+	<div class="video-container mt-4">
+	<iframe width="560" height="315"
+	src="https://www.youtube.com/embed/Ia6dNwVs1M8"
+	title="YouTube video player" frameborder="0"
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+	allowfullscreen>
+	</iframe>
+	</div>
+	</div>
+	</div>
+	
+	<div class="row mt-4">
+	<div class="col-md-6">
+	<h3>Self-Care & Dressing</h3>
+	<img src="https://th.bing.com/th/id/OIP.9W4ztfbEixe7dceLuj-TtgHaLH?w=186&h=279&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Comfortable maternity wear" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://cdn2.stylecraze.com/wp-content/uploads/2017/10/Top-5-Comfortable-And-Trendy-Maternity-Outfits.jpg.webp" alt="Maternity clothes">
+	<img src="https://th.bing.com/th/id/OIP.OIuaKCEIpZOyytGonqYaggHaId?w=166&h=190&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Pregnancy journal">
+	<img src="https://eminenceorganics.com/sites/default/files/content/blog/2020/eminence-organics-skin-care-for-pregnancy.jpg" alt="Pregnancy skincare">
+	</div>
+	
+	<div class="recommended">
+	<h5>Self-Care Tips:</h5>
+	<ul>
+	<li>Start moisturizing belly to prevent stretch marks - use cocoa butter or vitamin E oil</li>
+	<li>Use ginger or peppermint for morning sickness - try candies, tea, or aromatherapy</li>
+	<li>Take short naps when fatigued - your body is working hard growing a placenta</li>
+	<li>Stay hydrated with small, frequent sips - helps with nausea and fatigue</li>
+	<li>Begin pregnancy journal - document symptoms, feelings, and milestones</li>
+	</ul>
+	
+	<h5 class="mt-3">Dressing Tips:</h5>
+	<ul>
+	<li>Loose, comfortable clothing - allows for bloating and breast changes</li>
+	<li>Stretchy waistbands - accommodates growing uterus</li>
+	<li>Layered outfits for temperature changes - pregnancy can cause hot flashes</li>
+	<li>Supportive bras (may need larger size) - breasts often grow first</li>
+	</ul>
+	</div>
+	</div>
+	
+	<div class="col-md-6">
+	<h3>Emergency & Essential Tips</h3>
+	<img src="https://th.bing.com/th/id/OIP.x9MrbedLCrnC0qjamYjnzQHaE8?w=289&h=193&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Doctor consultation" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://th.bing.com/th/id/OIP.pZAqJFEDjdd9y7PkmA96hQHaHa?w=212&h=212&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Prenatal vitamins">
+	<img src="https://th.bing.com/th/id/OIP.Cq8ux-7UhwlJl9GjC62vRwHaE8?w=258&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Doctor visit">
+	<img src="https://th.bing.com/th/id/OIP.J5APsO10hwIy15NEx029JQHaE8?w=247&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Medical checkup">
+	</div>
+	
+	<div class="recommended">
+	<h5>Medical Care:</h5>
+	<ul>
+	<li>Schedule first prenatal visit by week 8 - includes blood tests and ultrasound</li>
+	<li>Start prenatal vitamins with folic acid - crucial for early development</li>
+	<li>Discuss medications with doctor - some may not be pregnancy-safe</li>
+	<li>Get flu shot (recommended in pregnancy) - protects you and baby</li>
+	</ul>
+	
+	<h5 class="mt-3">Warning Signs:</h5>
+	<ul>
+	<li>Severe abdominal pain - could indicate ectopic pregnancy</li>
+	<li>Heavy bleeding - different from light spotting</li>
+	<li>Severe vomiting (unable to keep liquids down) - risk of dehydration</li>
+	<li>High fever (>101°F) - may indicate infection</li>
+	<li>Painful urination - possible UTI needing treatment</li>
+	</ul>
+	</div>
+	</div>
+	</div>
+	</div>
+	
+	<!-- Second Trimester -->
+	<div class="tab-pane fade" id="pills-second" role="tabpanel">
+	<div class="trimester-banner">Second Trimester (Weeks 13-27)</div>
+	
+	<div class="row">
+	<div class="col-md-6">
+	<h3>Nutrition</h3>
+	<img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Healthy pregnancy foods" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Calcium foods">
+	<img src="https://images.unsplash.com/photo-1518492104633-130d0cc84637?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Omega-3 foods">
+	<img src="https://images.unsplash.com/photo-1547592180-85f173990554?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Iron-rich foods">
+	</div>
+	
+	<div class="recommended">
+	<h5>Recommended Foods:</h5>
+	<ul>
+	<li>Calcium-rich foods (dairy, almonds, leafy greens) - supports baby's bone development</li>
+	<li>Omega-3 sources (salmon, chia seeds, walnuts) - aids brain development</li>
+	<li>Iron-rich foods with vitamin C for absorption - prevents anemia (try spinach with orange slices)</li>
+	<li>Colorful fruits and vegetables - provides variety of nutrients</li>
+	<li>Small, frequent meals for heartburn - helps manage digestive changes</li>
+	</ul>
+	</div>
+	
+	<div class="warning">
+	<h5>Foods to Avoid:</h5>
+	<ul>
+	<li>Excessive salty foods (can increase swelling) - contributes to water retention</li>
+	<li>Raw sprouts (risk of bacteria) - alfalfa, clover, etc.</li>
+	<li>Undercooked shellfish - potential source of foodborne illness</li>
+	<li>Excess sugar and processed foods - can lead to excessive weight gain</li>
+	<li>Artificial sweeteners (except stevia in moderation) - some may affect baby</li>
+	</ul>
+	</div>
+	
+	<div class="video-container mt-4">
+	<iframe width="320" height="560"
+	src="https://www.youtube.com/embed/ozRRcUWn8TA"
+	title="YouTube video player" frameborder="0"
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+	allowfullscreen>
+	</iframe>
+	</div>
+	</div>
+	
+	<div class="col-md-6">
+	<h3>Exercise & Yoga</h3>
+	<img src="https://th.bing.com/th/id/OIP.Dx3GavJ5ezhVgI2ld0u1NQHaEK?w=321&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Prenatal exercise" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://th.bing.com/th/id/R.2996f2895ae928551e1d80e019e2033c?rik=zDk9DrYSyzoqkg&riu=http%3a%2f%2fwww.torontoyogamamas.com%2fuploads%2f1%2f9%2f7%2f1%2f19719197%2fyoga-for-2nd-trimester-01_orig.jpg&ehk=KnPBy0ATAWPXnxIGH6rQJkClkYkviDVjk6h6nWAqZUs%3d&risl=&pid=ImgRaw&r=0" alt="Prenatal yoga">
+	<img src="https://images.myloapp.in/webP_images/5396bf54-dcc7-4e11-98f8-c0f6ef245d7d.webp" alt="Walking">
+	<img src="https://th.bing.com/th/id/OIP.xtvYh4owCkYZGG6Qk5BvsAHaE8?w=270&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Swimming">
+	</div>
+	
+	<div class="recommended">
+	<h5>Recommended Exercises:</h5>
+	<ul>
+	<li>Prenatal yoga (focus on hip openers) - prepares body for labor</li>
+	<li>Swimming or water exercises - relieves pressure on joints</li>
+	<li>Stationary cycling - safe cardiovascular option</li>
+	<li>Modified strength training - maintains muscle tone</li>
+	<li>Pelvic tilts and squats - strengthens labor muscles</li>
+	</ul>
+	</div>
+	
+	<div class="warning">
+	<h5>Exercises to Avoid:</h5>
+	<ul>
+	<li>Exercises lying flat on back - can compress vena cava</li>
+	<li>Activities with jumping or quick direction changes - risk of falls</li>
+	<li>Exercises that cause strain or breath holding - can reduce oxygen to baby</li>
+	<li>Hot yoga or exercise in hot environments - risk of overheating</li>
+	<li>Exercises with risk of abdominal trauma - contact sports</li>
+	</ul>
+	</div>
+	
+	<div class="video-container mt-4">
+	<iframe width="560" height="315"
+	src="https://www.youtube.com/embed/XhqntqSGKsc"
+	title="YouTube video player" frameborder="0"
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+	allowfullscreen>
+	</iframe>
+	
+	
+	</div>
+	</div>
+	</div>
+	
+	<div class="row mt-4">
+	<div class="col-md-6">
+	<h3>Self-Care & Dressing</h3>
+	<img src="https://th.bing.com/th/id/OIP.qpYG3YZx-GyYAuBcd3D3LgHaJ4?w=208&h=277&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Maternity clothing" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://www.awesomeinventions.com/wp-content/uploads/2021/01/full-body-maternity-support-pillows-size.jpg" alt="Pregnancy pillow">
+	<img src="https://cdn2.momjunction.com/wp-content/uploads/2020/06/The-Pregnancy-Journal-A-Day-to-Day-Guide-By-A--Christine-Harris.jpg.webp" alt="Pregnancy journal">
+	<img src="https://i.pinimg.com/736x/fd/9e/87/fd9e87cf6f07b88acfd0c88275dd9ec1.jpg" alt="Pregnancy skincare">
+	</div>
+	
+	<div class="recommended">
+	<h5>Self-Care Tips:</h5>
+	<ul>
+	<li>Use pregnancy pillow for better sleep - supports growing belly</li>
+	<li>Practice perineal massage (from week 34) - may reduce tearing during birth</li>
+	<li>Moisturize growing belly daily - helps with itching and stretch marks</li>
+	<li>Start prenatal massage (with certified therapist) - relieves back pain</li>
+	<li>Practice relaxation techniques - prepares for labor</li>
+	</ul>
+	
+	<h5 class="mt-3">Dressing Tips:</h5>
+	<ul>
+	<li>Invest in maternity wear with belly support - more comfortable as bump grows</li>
+	<li>Low-heeled, supportive shoes - helps with changing center of gravity</li>
+	<li>Layered clothing for temperature regulation - hormonal changes affect body temp</li>
+	<li>Compression socks for swelling - improves circulation</li>
+	<li>Belly bands for support - relieves back pressure</li>
+	</ul>
+	</div>
+	</div>
+	
+	<div class="col-md-6">
+	<h3>Emergency & Essential Tips</h3>
+	<img src="https://th.bing.com/th/id/OIP.fzH_sui39X3jN_EMlC7NIQHaHa?w=174&h=182&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Prenatal checkup" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://th.bing.com/th/id/OIP.fjtNrfsvhhwJRqTevrrNFAAAAA?w=237&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Ultrasound">
+	<img src="https://th.bing.com/th/id/OIP.J5APsO10hwIy15NEx029JQHaE8?w=247&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Medical checkup">
+	<img src="https://th.bing.com/th/id/OIP.us3nFI1DLaGu4lzmCSGBIAHaJ4?w=139&h=185&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Prenatal vitamins">
+	</div>
+	
+	<div class="recommended">
+	<h5>Medical Care:</h5>
+	<ul>
+	<li>Anatomy scan around week 20 - checks baby's development</li>
+	<li>Glucose screening test (24-28 weeks) - screens for gestational diabetes</li>
+	<li>Continue prenatal vitamins - especially important for iron and calcium</li>
+	<li>Monitor blood pressure regularly - watches for preeclampsia</li>
+	<li>Discuss birth plan with provider - preferences for labor and delivery</li>
+	</ul>
+	
+	<h5 class="mt-3">Warning Signs:</h5>
+	<ul>
+	<li>Regular painful contractions - could indicate preterm labor</li>
+	<li>Severe headache or vision changes - possible preeclampsia symptom</li>
+	<li>Decreased fetal movement - should feel regular movement by now</li>
+	<li>Sudden swelling in hands/face - potential sign of high blood pressure</li>
+	<li>Vaginal bleeding or fluid leakage - possible membrane rupture</li>
+	</ul>
+	</div>
+	</div>
+	</div>
+	</div>
+	
+	<!-- Third Trimester -->
+	<div class="tab-pane fade" id="pills-third" role="tabpanel">
+	<div class="trimester-banner">Third Trimester (Weeks 28-40+)</div>
+	
+	<div class="row">
+	<div class="col-md-6">
+	<h3>Nutrition</h3>
+	<img src="https://th.bing.com/th/id/OIP.Ei24jXPgNQCo18DlCT0pqwHaEK?w=314&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Healthy pregnancy foods" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://th.bing.com/th/id/OIP.CLsxf4tOkG-vRn68VxbyswHaHa?w=186&h=186&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="High fiber foods">
+	<img src="https://images.unsplash.com/photo-1518492104633-130d0cc84637?ixlib=rb-1.2.1&auto=format&fit=crop&w=400&q=80" alt="Protein snacks">
+	<img src="https://th.bing.com/th/id/OIP.9ZlyuXFuWMZlEV7Tp2aawQAAAA?w=191&h=191&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Hydrating foods">
+	</div>
+	
+	<div class="recommended">
+	<h5>Recommended Foods:</h5>
+	<ul>
+	<li>High-fiber foods for constipation - common in late pregnancy</li>
+	<li>Protein-rich snacks for sustained energy - helps with fatigue</li>
+	<li>Magnesium-rich foods (bananas, avocados) - may help with leg cramps</li>
+	<li>Small, frequent meals for comfort - uterus crowds digestive organs</li>
+	<li>Hydrating foods (cucumbers, watermelon) - helps with swelling</li>
+	</ul>
+	</div>
+	
+	<div class="warning">
+	<h5>Foods to Avoid:</h5>
+	<ul>
+	<li>Large meals that cause discomfort - can trigger heartburn</li>
+	<li>Spicy foods if experiencing heartburn - may aggravate symptoms</li>
+	<li>Excessive processed foods - focus on nutrient-dense options</li>
+	<li>Undercooked meats or unpasteurized cheeses - food safety still important</li>
+	<li>Excess caffeine (can affect sleep) - you need quality rest</li>
+	</ul>
+	</div>
+	
+	<div class="video-container mt-4">
+	<iframe width="320" height="560"
+	src="https://www.youtube.com/embed/7MjLXwbGhDY"
+	title="YouTube video player" frameborder="0"
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+	allowfullscreen>
+	</iframe>
+	</div>
+	</div>
+	
+	<div class="col-md-6">
+	<h3>Exercise & Yoga</h3>
+	<img src="https://th.bing.com/th/id/OIP.2rXBCgBOwmY7uxTeIkePiQHaLH?w=115&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7s" alt="Prenatal yoga third trimester" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://th.bing.com/th/id/OIP.Hn__GRbeMNySq-tNxYKaCQHaEK?w=302&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Prenatal yoga">
+	<img src="https://wifehealth.com/wp-content/uploads/2025/02/When-To-Start-Walking-During-Pregnancy-Third-Trimester-1024x1024.jpg" alt="Walking">
+	<img src="https://www.nourishmovelove.com/wp-content/uploads/2023/03/pregnancy-ball-exercises-hip-opener-scaled.jpg" alt="Birth ball">
+	</div>
+	
+	<div class="recommended">
+	<h5>Recommended Exercises:</h5>
+	<ul>
+	<li>Prenatal yoga (focus on labor preparation) - breathing and positioning</li>
+	<li>Walking (modified for comfort) - maintain activity as able</li>
+	<li>Pelvic floor exercises (Kegels) - strengthens for pushing stage</li>
+	<li>Birth ball exercises - helps baby engage in pelvis</li>
+	<li>Gentle stretching - relieves aches and pains</li>
+	</ul>
+	</div>
+	
+	<div class="warning">
+	<h5>Exercises to Avoid:</h5>
+	<ul>
+	<li>Exercises with balance risk - center of gravity has shifted</li>
+	<li>High-intensity workouts - conserve energy for labor</li>
+	<li>Exercises lying flat on back - can cause dizziness</li>
+	<li>Any activity causing pain or discomfort - listen to your body</li>
+	<li>Exercises that cause breathlessness - baby needs oxygen</li>
+	</ul>
+	</div>
+	<div class="video-container mt-4">
+	<iframe width="560" height="315"
+	src="https://www.youtube.com/embed/qkhLev3bKd0"
+	title="YouTube video player" frameborder="0"
+	allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+	allowfullscreen>
+	</iframe>
+	</div>
+	</div>
+	</div> 
+	
+	<div class="row mt-4">
+	<div class="col-md-6">
+	<h3>Self-Care & Dressing</h3>
+	<img src="https://th.bing.com/th/id/OIP.EGw_FZEH162y6QcmHo7UwgHaLH?w=204&h=306&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Maternity clothing third trimester" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://www.kallysleep.com/wp-content/uploads/2019/02/KS2020_UP_Hero_Label-1-scaled.jpg" alt="Pregnancy pillow">
+	<img src="https://th.bing.com/th/id/OIP.OLhdk9NjZwpQZSofpw91aAAAAA?cb=iwc2&rs=1&pid=ImgDetMain" alt="Hospital bag">
+	<img src="https://th.bing.com/th/id/OIP.3lZ27VjeOeHsrLlo2Ed2lQHaJY?w=131&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Pregnancy skincare">
+	</div>
+	
+	<div class="recommended">
+	<h5>Self-Care Tips:</h5>
+	<ul>
+	<li>Sleep on your side with pillows for support - optimal position for circulation</li>
+	<li>Pack hospital bag by week 36 - include essentials for you and baby</li>
+	<li>Practice relaxation and breathing techniques - prepares for labor</li>
+	<li>Take warm baths for aches (not too hot) - soothes sore muscles</li>
+	<li>Do perineal massage (from week 34) - may reduce tearing during birth</li>
+	</ul>
+	
+	<h5 class="mt-3">Dressing Tips:</h5>
+	<ul>
+	<li>Comfortable, stretchy maternity clothes - accommodate growing belly</li>
+	<li>Slip-on shoes (bending may be difficult) - convenience is key</li>
+	<li>Supportive belly bands - relieves back pressure</li>
+	<li>Loose, breathable fabrics - helps with temperature regulation</li>
+	<li>Nursing bras if planning to breastfeed - prepares for postpartum</li>
+	</ul>
+	</div>
+	</div>
+	
+	<div class="col-md-6">
+	<h3>Emergency & Essential Tips</h3>
+	<img src="https://th.bing.com/th/id/OIP.B1VLlIxsukCJ4md_OkhR1QHaEO?cb=iwc2&rs=1&pid=ImgDetMain" alt="Final prenatal checkup" class="img-fluid">
+	
+	<div class="media-gallery">
+	<img src="https://th.bing.com/th/id/OIP.naBHNrvnn2WSmfFKRpfoZQHaE9?cb=iwc2&pid=ImgDet&w=184&h=123&c=7&dpr=1.3" alt="Doctor visit">
+	<img src="https://th.bing.com/th/id/OIP.6QP0-h-xEa2TXSTOUD7TRwHaE8?w=235&h=180&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Medical checkup">
+	<img src="https://th.bing.com/th/id/OIP.NG3PLt1PoW2wFOsKL3_YygHaHa?w=190&h=190&c=7&r=0&o=5&cb=iwc2&dpr=1.3&pid=1.7" alt="Prenatal vitamins">
+	</div>
+	
+	<div class="recommended">
+	<h5>Medical Care:</h5>
+	<ul>
+	<li>Weekly checkups after week 36 - monitors baby's position and health</li>
+	<li>Group B strep test (35-37 weeks) - screens for bacterial infection</li>
+	<li>Discuss labor signs and when to go to hospital - know what to expect</li>
+	<li>Finalize birth plan but stay flexible - circumstances may change</li>
+	<li>Continue prenatal vitamins - important until delivery</li>
+	</ul>
+	
+	<h5 class="mt-3">Warning Signs:</h5>
+	<ul>
+	<li>Regular contractions (5-1-1 pattern) - 5 mins apart, 1 min long, for 1 hour</li>
+	<li>Water breaking (can be a gush or trickle) - note color and time</li>
+	<li>Severe headache or vision changes - possible preeclampsia</li>
+	<li>Decreased fetal movement - should monitor kick counts</li>
+	<li>Vaginal bleeding (more than spotting) - could indicate complications</li>
+	</ul>
+	</div>
+	</div>
+	</div>
+	</div>
+	</div>
+	
+	<h2 class="mt-5">Additional Pregnancy Resources</h2>
+	
+	<div class="row">
+	<div class="col-md-4">
+	<div class="card">
+	<div class="card-header">
+	<i class="fas fa-book pregnancy-icon"></i> Recommended Books
+	</div>
+	<div class="card-body">
+	<ul class="tips-list">
+	<li>"What to Expect When You're Expecting" by Heidi Murkoff</li>
+	<li>"The Mama Natural Week-by-Week Guide to Pregnancy" by Genevieve Howland</li>
+	<li>"Ina May's Guide to Childbirth" by Ina May Gaskin</li>
+	<li>"The Expectant Father" by Armin A. Brott (for partners)</li>
+	<li>"The Pregnancy Countdown Book" by Susan Magee</li>
+	</ul>
+	</div>
+	</div>
+	</div>
+	
+	<div class="col-md-4">
+	<div class="card">
+	<div class="card-header">
+	<i class="fas fa-mobile-alt pregnancy-icon"></i> Helpful Apps
+	</div>
+	<div class="card-body">
+	<ul class="tips-list">
+	<li>Ovia Pregnancy Tracker</li>
+	<li>The Bump Pregnancy Countdown</li>
+	<li>BabyCenter Pregnancy Tracker</li>
+	<li>Pregnancy+ (with 3D baby images)</li>
+	<li>Full Term - Contraction Timer</li>
+	</ul>
+	</div>
+	</div>
+	</div>
+	
+	<div class="col-md-4">
+	<div class="card">
+	<div class="card-header">
+	<i class="fas fa-globe pregnancy-icon"></i> Online Communities
+	</div>
+	<div class="card-body">
+	<ul class="tips-list">
+	<li>r/BabyBumps on Reddit</li>
+	<li>What to Expect Community</li>
+	<li>BabyCenter Birth Clubs</li>
+	<li>The Bump Forums</li>
+	<li>Local Facebook pregnancy groups</li>
+	</ul>
+	</div>
+	</div>
+	</div>
+	</div>
+	
+	<div class="card mt-4">
+	<div class="card-header">
+	<i class="fas fa-question-circle pregnancy-icon"></i> Frequently Asked Questions
+	</div>
+	<div class="card-body">
+	<div class="accordion" id="faqAccordion">
+	<div class="accordion-item">
+	<h2 class="accordion-header" id="headingOne">
+	<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne">
+	When should I call my doctor about decreased fetal movement?
+	</button>
+	</h2>
+	<div id="collapseOne" class="accordion-collapse collapse">
+	<div class="accordion-body">
+	If you notice decreased fetal movement, first try drinking something cold and sweet, then lie on your left side and focus on counting kicks. You should feel at least 10 movements in 2 hours. If you don't reach this count, or if movements have significantly decreased from your baby's normal pattern, call your healthcare provider immediately.
+	</div>
+	</div>
+	</div>
+	<div class="accordion-item">
+	<h2 class="accordion-header" id="headingTwo">
+	<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo">
+	What are the real signs of labor?
+	</button>
+	</h2>
+	<div id="collapseTwo" class="accordion-collapse collapse">
+	<div class="accordion-body">
+	True labor signs include: contractions that become longer, stronger, and closer together (following the 5-1-1 rule: 5 minutes apart, lasting 1 minute each, for 1 hour); your water breaking (can be a gush or trickle); a bloody show (mucus plug with blood); and sometimes diarrhea or nesting urges. False labor (Braxton Hicks) contractions are irregular and don't intensify.
+	</div>
+	</div>
+	</div>
+	<div class="accordion-item">
+	<h2 class="accordion-header" id="headingThree">
+	<button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree">
+	How much weight should I gain during pregnancy?
+	</button>
+	</h2>
+	<div id="collapseThree" class="accordion-collapse collapse">
+	<div class="accordion-body">
+	Weight gain recommendations depend on your pre-pregnancy BMI:
+	<ul>
+	<li>Underweight (BMI < 18.5): 28-40 lbs</li>
+	<li>Normal weight (BMI 18.5-24.9): 25-35 lbs</li>
+	<li>Overweight (BMI 25-29.9): 15-25 lbs</li>
+	<li>Obese (BMI ≥ 30): 11-20 lbs</li>
+	</ul>
+	These ranges are for singleton pregnancies. Your doctor may adjust based on your individual health.
+	</div>
+	</div>
+	</div>
+	</div>
+	</div>
+	</div>
+	</div>
+	
+	<footer class="mt-5">
+	<div class="container">
+	<div class="row">
+	<div class="col-md-4">
+	<h5>About Us</h5>
+	<p>Women's Health Platform is dedicated to providing accurate, up-to-date health information for women at all stages of life.</p>
+	</div>
+	<div class="col-md-4">
+	<h5>Quick Links</h5>
+	<ul class="list-unstyled">
+	<li><a href="period3.html" class="text-white">Period Care</a></li>
+	<li><a href="pcod4.html" class="text-white">PCOD</a></li>
+	<li><a href="pregnancy3.html" class="text-white">Pregnancy Care</a></li>
+	<li><a href="frontpage.html" class="text-white">Login</a></li>
+	</ul>
+	</div>
+	<div class="col-md-4">
+	<h5>Contact</h5>
+	<ul class="list-unstyled">
+	<li>Email: info@womenshealth.com</li>
+	<li>Phone: (123) 456-7890</li>
+	<li>Address: 123 Health St, Wellness City</li>
+	</ul>
+	</div>
+	</div>
+	<hr class="bg-light">
+	<div class="text-center">
+	<p class="mb-0">© 2025 Women's Health Platform. All rights reserved.</p>
+	</div>
+	</div>
+	</footer>
+	
+	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
+	<script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> 
+	</body>
+	</html> 
+
